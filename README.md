@@ -81,3 +81,9 @@ brain-lora paper-analysis --config /path/to/paper_analysis.yaml
 Use the workflow templates under `configs/workflows/` as the field reference.
 All input and output paths must be set explicitly; no dataset, split, weight,
 checkpoint, feature cache, or result file is included in this repository.
+
+
+
+## Citation
+If you use this code, please cite:
+C. Diana-Albelda*, F. Kekwick* et al. "Convergent Performance, Divergent Mechanisms in LoRA-Adapted Vision Foundation Models for Brain MRI". arXiv:2610.28255.
