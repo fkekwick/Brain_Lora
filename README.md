@@ -86,4 +86,9 @@ checkpoint, feature cache, or result file is included in this repository.
 
 ## Citation
 If you use this code, please cite:
-C. Diana-Albelda*, F. Kekwick* et al. "Convergent Performance, Divergent Mechanisms in LoRA-Adapted Vision Foundation Models for Brain MRI". arXiv:2610.28255.
+@article{diana2026convergent,
+  title={Convergent Performance, Divergent Mechanisms in LoRA-Adapted Vision Foundation Models for Brain MRI},
+  author={Diana-Albelda, Cecilia and Kekwick, Fiona and Mehta, Raghav and Kulbaka, Aleksandra and Matthews, Paul M and Bescos, Jesus and Garc{\'\i}a-Mart{\'\i}n, {\'A}lvaro and Bai, Wenjia and Kainz, Bernhard},
+  journal={arXiv preprint arXiv:2610.28255},
+  year={2026}
+}
